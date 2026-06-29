@@ -1,0 +1,22 @@
+{
+    "categories": [
+      {
+        "id": "salatalar",
+        "title": "SALATALAR",
+        "subtitle": "Fresh & Organic",
+        "items": [
+          { "name": "Phuket Special Salad", "description": "Avocado, mixed greens, walnut, signature dressing", "price": "₺ 250" },
+          { "name": "Burrata Garden", "description": "Fresh burrata, heirloom tomatoes, basil pesto", "price": "₺ 320" }
+        ]
+      },
+      {
+        "id": "nargile",
+        "title": "NARGİLE",
+        "subtitle": "Premium Shisha Experience",
+        "items": [
+          { "name": "Obsidian Mix", "description": "Blackberry, mint, and a touch of iced exotic fruits", "price": "₺ 450" },
+          { "name": "Tropical Phuket", "description": "Mango, passion fruit, pineapple chill", "price": "₺ 480" }
+        ]
+      }
+    ]
+  }
